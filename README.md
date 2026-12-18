@@ -24,10 +24,9 @@ code and runs no builds.
 
 ## Coming from Peer Transfer
 
-Data Bounce is the same app under a new name. Peer Transfer 1.3.0 and older update to it by
-themselves from Settings › Updates (through
-[peer-transfer-releases](https://github.com/yashasraj615/peer-transfer-releases)), keeping your
-identity, pairings and chats. Installing the new `.exe` or `.apk` over an old copy works too.
+Data Bounce is the same app under a new name. To move from Peer Transfer 1.3.0 or older, install
+the new `.exe` or `.apk` over it: your identity, pairings, chats and settings come with you. From
+1.3.1 on, Data Bounce updates itself from Settings › Updates.
 
 ## Checking a download
 
